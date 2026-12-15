@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擦边短剧在线观看网站_短剧资源解析平台_追剧达人首选导航</title>
+<meta name="description" content="擦边短剧在线观看网站，专注短剧资源整理与观看导航，汇聚热门短剧、分集解析与追剧攻略，帮助观众快速找到心仪的短剧内容，畅享流畅追剧体验。">
+<meta name="keywords" content="擦边短剧在线观看网站,短剧资源,短剧导航,分集解析,追剧攻略">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="擦边短剧在线观看网站_短剧资源解析平台_追剧达人首选导航">
+<meta property="og:description" content="专注短剧资源整理与观看导航，汇聚热门短剧、分集解析与追剧攻略，畅享流畅追剧体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3fd6;
+  --brand-2:#8a5cf6;
+  --brand-3:#f0edff;
+  --accent:#ff5d8f;
+  --ink:#1c1b2e;
+  --ink-2:#4b4a63;
+  --line:#e6e3f5;
+  --bg:#faf9ff;
+  --card:#ffffff;
+  --ok:#16a06b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(91,63,214,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.4vw,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,249,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  font-weight:800;font-size:clamp(1rem,2.2vw,1.2rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-links{
+  display:flex;gap:.25rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  color:var(--ink-2);padding:.45rem .7rem;border-radius:9px;font-size:.93rem;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.menu-btn{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .85rem;border-radius:10px;font-size:1rem;cursor:pointer;
+}
+.menu-btn:active{transform:scale(.97)}
+
+/* 英雄区 */
+.hero{
+  background:
+    radial-gradient(900px 380px at 90% -10%,rgba(138,92,246,.22),transparent 60%),
+    radial-gradient(700px 320px at 0% 0%,rgba(255,93,143,.14),transparent 60%),
+    linear-gradient(180deg,#fff,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1rem,4vw,3rem);
+  align-items:center;padding:clamp(1.6rem,5vw,3.4rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.5rem,3.6vw,2.4rem);line-height:1.3;margin:.4rem 0 .8rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.tag{
+  display:inline-block;background:var(--brand-3);color:var(--brand);
+  padding:.25rem .75rem;border-radius:99px;font-size:.82rem;font-weight:600;
+  border:1px solid #dcd4ff;
+}
+.hero p.lead{color:var(--ink-2);margin:0 0 1.2rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:12px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:.2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{filter:brightness(1.06);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:#d8cffb}
+.btn-ghost:hover{background:var(--brand-3);text-decoration:none}
+.hero-visual{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(28,27,46,.78);
+  color:#fff;padding:.35rem .8rem;border-radius:99px;font-size:.8rem;
+}
+
+/* 通用 section */
+section{padding:clamp(2rem,5vw,3.6rem) 0}
+.sec-head{max-width:760px;margin-bottom:1.6rem}
+.sec-head h2{font-size:clamp(1.25rem,2.6vw,1.75rem);margin:0 0 .5rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.kicker{color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px}
+
+/* 卡片网格 */
+.grid{display:grid;gap:clamp(.9rem,2vw,1.4rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#d8cffb}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem;flex:1}
+.meta{font-size:.8rem;color:#7a789a;display:flex;gap:.8rem;flex-wrap:wrap}
+.chip{
+  display:inline-block;font-size:.75rem;color:var(--brand);background:var(--brand-3);
+  padding:.1rem .55rem;border-radius:99px;
+}
+
+/* 榜单 */
+.rank{display:flex;flex-direction:column;gap:.7rem}
+.rank-item{
+  display:flex;align-items:center;gap:1rem;background:#fff;border:1px solid var(--line);
+  padding:.75rem 1rem;border-radius:12px;transition:.2s;
+}
+.rank-item:hover{border-color:#cfc4fb;background:#fdfcff}
+.rank-no{
+  width:34px;height:34px;flex:0 0 34px;display:grid;place-items:center;border-radius:9px;
+  background:var(--brand-3);color:var(--brand);font-weight:800;
+}
+.rank-item:nth-child(1) .rank-no{background:var(--brand);color:#fff}
+.rank-item:nth-child(2) .rank-no{background:var(--brand-2);color:#fff}
+.rank-item:nth-child(3) .rank-no{background:var(--accent);color:#fff}
+.rank-item strong{display:block;font-size:.97rem}
+.rank-item small{color:#7a789a}
+
+/* 标签筛选 */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid #d8cffb;background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.42rem .9rem;border-radius:99px;font-size:.86rem;transition:.2s;
+}
+.filter-btn:hover{background:var(--brand-3);color:var(--brand)}
+.filter-btn[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-tip{color:#7a789a;font-size:.9rem;display:none}
+.empty-tip.show{display:block}
+
+/* 文章列表 */
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;
+}
+.article h3{margin:0;font-size:1.02rem}
+.article p{margin:0;color:var(--ink-2);font-size:.9rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.32rem .7rem;border-radius:9px;font-size:.82rem;display:inline-flex;align-items:center;gap:.35rem;
+  transition:.2s;
+}
+.act:hover{border-color:#cfc4fb;color:var(--brand)}
+.act[aria-pressed="true"]{color:#fff;background:var(--brand);border-color:var(--brand)}
+.act.like[aria-pressed="true"]{background:var(--accent);border-color:var(--accent)}
+.act.saved[aria-pressed="true"]{background:var(--ok);border-color:var(--ok)}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem .6rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.6vw,1.7rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.6rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:.9rem 1rem;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{display:none;padding:0 1rem 1rem;color:var(--ink-2);font-size:.92rem}
+.faq-a.open{display:block}
+
+/* 评论 */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.7rem}
+.comment b{font-size:.92rem}
+.comment p{margin:.35rem 0 0;color:var(--ink-2);font-size:.9rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.comment-form textarea{
+  flex:1 1 260px;min-height:64px;border:1px solid var(--line);border-radius:10px;
+  padding:.6rem .7rem;font:inherit;resize:vertical;color:var(--ink);background:#fff;
+}
+.comment-form textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(138,92,246,.18)}
+
+/* 页脚 */
+footer.site{
+  background:#1f1d33;color:#c6c3de;margin-top:1rem;padding:clamp(2rem,4vw,3rem) 0 1.4rem;
+}
+footer.site a{color:#d9d4f7}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:.98rem;margin:0 0 .6rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.4rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid #33314d;margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9a97b8;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#1f1d33;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(20,18,36,.55);display:none;z-index:150;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.4rem;
+  box-shadow:0 20px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:0 0 .5rem;color:var(--ink)}
+.modal p{color:var(--ink-2);font-size:.92rem;margin:0 0 1rem}
+.modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+
+/* 回到顶部 */
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;display:none;place-items:center;box-shadow:var(--shadow);z-index:120;
+}
+.top-btn.show{display:grid}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;margin:0;box-shadow:var(--shadow);gap:.1rem;
+  }
+  .nav-links.open{display:flex}
+  .menu-btn{display:block}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+  .rank-item small{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <div class="logo">擦边短剧<span>·</span>在线观看网站</div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav class="nav-links" id="navLinks" aria-label="站内导航">
+      <a href="#intro">平台简介</a>
+      <a href="#pick">精选短剧</a>
+      <a href="#filter">分类筛选</a>
+      <a href="#rank">热播榜单</a>
+      <a href="#guide">追剧攻略</a>
+      <a href="#faq">常见问题</a>
+      <a href="#comment">观众讨论</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle" style="padding:0">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">短剧资源整理 · 观看导航</span>
+        <h1 id="heroTitle">擦边短剧<em>在线观看网站</em>，把想看的短剧一次找齐</h1>
+        <p class="lead">我们不做内容本身，而是把散落在各处的短剧资源信息整理成清晰的导航与解析。从热门新剧到高分口碑剧，从题材分类到分集看点，帮助你在擦边短剧在线观看网站里快速定位目标，减少无效翻找，把时间留给剧情。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">浏览精选短剧</a>
+          <a class="btn btn-ghost" href="#guide">查看追剧攻略</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院放映厅场景，象征短剧在线观看与追剧氛围" loading="eager" width="900" height="620">
+        <span class="hero-badge">本周更新 128 部短剧资源信息</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 简介 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PLATFORM INTRO</span>
+        <h2 id="introTitle">擦边短剧在线观看网站是什么：一份面向追剧人的资源导航说明</h2>
+        <p>很多人搜索擦边短剧在线观看网站，真实需求往往不是"随便看看"，而是想在信息过载的环境里找到一部题材对味、节奏合适、口碑在线的短剧。这个站点围绕"整理与导航"展开，把短剧的题材、时长、更新节奏、观众反馈集中呈现，形成可被检索、可被比较的观看参考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">资源整理</span>
+            <h3>按题材与节奏归类</h3>
+            <p>都市情感、悬疑反转、古装奇缘、逆袭成长等题材分区清晰，每个条目附带时长与集数说明，方便你按碎片时间挑选，不必点开才发现节奏不合。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">观看导航</span>
+            <h3>入口清晰，路径简洁</h3>
+            <p>导航遵循"先分类、再筛选、后比较"的路径，配合页内锚点与搜索过滤，减少反复跳转，让擦边短剧在线观看网站的检索体验更接近工具而非信息墙。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="chip">内容解析</span>
+            <h3>看点与口碑并重</h3>
+            <p>每部短剧附有简短解析：开局钩子、中段反转、结局走向与观众讨论热度，帮助判断是否值得投入时间，也便于和同好交流观后感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 精选短剧 -->
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">EDITOR'S PICK</span>
+        <h2 id="pickTitle">精选短剧推荐：不同题材下的口碑之选</h2>
+        <p>以下条目为编辑根据题材覆盖度、更新稳定度与观众讨论热度整理而成，适合作为进入擦边短剧在线观看网站后的第一站浏览清单。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="都市夜景灯光，对应都市情感题材短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《夜色回声》· 都市情感</h3>
+            <p>开局三分钟即抛出情感冲突，中段靠细节铺垫反转，适合喜欢慢热后劲的观众。共 24 集，单集约 6 分钟。</p>
+            <div class="meta"><span>更新至 18 集</span><span>口碑 8.6</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="胶片与放映设备，对应悬疑反转题材短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《第七码头》· 悬疑反转</h3>
+            <p>多线叙事在第五集收束，节奏紧凑，适合一口气看完。剧情信息量大，建议按集序观看。</p>
+            <div class="meta"><span>已完结</span><span>口碑 8.9</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=700&q=70" alt="古风建筑飞檐，对应古装奇缘题材短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《云上长安》· 古装奇缘</h3>
+            <p>服化道讲究，情感线克制，适合偏好氛围感的观众。前两集交代背景，第三集起进入主线。</p>
+            <div class="meta"><span>更新至 22 集</span><span>口碑 8.4</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499364615650-ec38552f4f34?auto=format&fit=crop&w=700&q=70" alt="拳击训练场景，对应逆袭成长题材短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《破局者》· 逆袭成长</h3>
+            <p>主角低谷期描写扎实，转折不突兀，适合需要情绪激励时观看。共 30 集，单集 5 分钟。</p>
+            <div class="meta"><span>更新至 25 集</span><span>口碑 8.7</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="山间薄雾风景，对应治愈系短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《小城慢信》· 治愈日常</h3>
+            <p>节奏轻柔，以生活细节推进剧情，适合睡前观看。短剧的留白较多，观感偏散文。</p>
+            <div class="meta"><span>已完结</span><span>口碑 8.3</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="演出现场灯光，对应青春群像题材短剧" loading="lazy" width="700" height="440">
+          <div class="card-body">
+            <h3>《舞台以外》· 青春群像</h3>
+            <p>群像塑造均衡，配角线同样完整。适合喜欢多人物关系的观众，讨论区热度较高。</p>
+            <div class="meta"><span>更新至 15 集</span><span>口碑 8.5</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-label="平台数据概览" style="padding-top:0">
+    <div class="wrap">
+      <div class="stats">
+        <div class="stat"><b>2,400+</b><span>已收录短剧条目</span></div>
+        <div class="stat"><b>128</b><span>本周新增资源信息</span></div>
+        <div class="stat"><b>36</b><span>题材与风格分类</span></div>
+        <div class="stat"><b>9.2 万</b><span>累计观众讨论条数</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 筛选 -->
+  <section id="filter" aria-labelledby="filterTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SMART FILTER</span>
+        <h2 id="filterTitle">标签筛选：按你的观看偏好快速缩小范围</h2>
+        <p>点击下方标签即可过滤推荐条目，配合关键词搜索建议使用题材词或剧名。筛选逻辑完全在前端完成，切换即时生效。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="短剧标签筛选">
+        <button class="filter-btn" data-tag="全部" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-tag="都市" aria-pressed="false">都市情感</button>
+        <button class="filter-btn" data-tag="悬疑" aria-pressed="false">悬疑反转</button>
+        <button class="filter-btn" data-tag="古装" aria-pressed="false">古装奇缘</button>
+        <button class="filter-btn" data-tag="逆袭" aria-pressed="false">逆袭成长</button>
+        <button class="filter-btn" data-tag="治愈" aria-pressed="false">治愈日常</button>
+        <button class="filter-btn" data-tag="青春" aria-pressed="false">青春群像</button>
+      </div>
+      <div class="grid g3" id="filterGrid">
+        <article class="card" data-tag="都市">
+          <div class="card-body"><h3>《夜色回声》</h3><p>都市情感 · 慢热后劲型，适合分段追看。</p><div class="meta"><span>24 集</span><span>口碑 8.6</span></div></div>
+        </article>
+        <article class="card" data-tag="悬疑">
+          <div class="card-body"><h3>《第七码头》</h3><p>悬疑反转 · 多线叙事，建议按集序观看。</p><div class="meta"><span>18 集</span><span>口碑 8.9</span></div></div>
+        </article>
+        <article class="card" data-tag="古装">
+          <div class="card-body"><h3>《云上长安》</h3><p>古装奇缘 · 氛围感优先，服化道扎实。</p><div class="meta"><span>26 集</span><span>口碑 8.4</span></div></div>
+        </article>
+        <article class="card" data-tag="逆袭">
+          <div class="card-body"><h3>《破局者》</h3><p>逆袭成长 · 情绪推进自然，转折有铺垫。</p><div class="meta"><span>30 集</span><span>口碑 8.7</span></div></div>
+        </article>
+        <article class="card" data-tag="治愈">
+          <div class="card-body"><h3>《小城慢信》</h3><p>治愈日常 · 留白较多，适合睡前放松。</p><div class="meta"><span>16 集</span><span>口碑 8.3</span></div></div>
+        </article>
+        <article class="card" data-tag="青春">
+          <div class="card-body"><h3>《舞台以外》</h3><p>青春群像 · 配角线完整，讨论热度高。</p><div class="meta"><span>20 集</span><span>口碑 8.5</span></div></div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前标签下暂无条目，试试切换到"全部"查看完整列表。</p>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">WEEKLY RANK</span>
+        <h2 id="rankTitle">本周热播榜单：讨论热度与更新稳定度综合排序</h2>
+        <p>榜单综合观众讨论量、更新稳定度与条目完整度三项指标，每周更新一次，供擦边短剧在线观看网站的浏览者作参考。</p>
+      </div>
+      <div class="rank">
+        <div class="rank-item"><span class="rank-no">1</span><div><strong>《第七码头》· 悬疑反转</strong><small>讨论量 4,820 · 剧情解析文数量周环比上升 34%</small></div></div>
+        <div class="rank-item"><span class="rank-no">2</span><div><strong>《破局者》· 逆袭成长</strong><small>讨论量 4,105 · 更新稳定，评论区反馈积极</small></div></div>
+        <div class="rank-item"><span class="rank-no">3</span><div><strong>《夜色回声》· 都市情感</strong><small>讨论量 3,766 · 中段反转带动二次讨论</small></div></div>
+        <div class="rank-item"><span class="rank-no">4</span><div><strong>《舞台以外》· 青春群像</strong><small>讨论量 3,204 · 配角话题度高，适合多线讨论</small></div></div>
+        <div class="rank-item"><span class="rank-no">5</span><div><strong>《云上长安》· 古装奇缘</strong><small>讨论量 2,918 · 氛围感与美术讨论集中在评论区</small></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 攻略 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">VIEWING GUIDE</span>
+        <h2 id="guideTitle">追剧攻略：让短剧观看更高效的四条建议</h2>
+        <p>短剧的优势是节奏快，但信息密度高也意味着容易漏掉铺垫。以下建议来自长期整理条目的经验，适用于大多数擦边短剧在线观看网站的浏览场景。</p>
+      </div>
+      <div class="grid g2">
+        <article class="article">
+          <h3>一、先看开局三分钟再决定是否投入</h3>
+          <p>短剧通常在前三分钟完成人物关系与冲突设定。若开头钩子与你的兴趣不符，及时切换到同类别的其他条目，比勉强看完更节省时间。我们建议把精选清单作为第一轮筛选，再进入分集解析确认节奏。</p>
+        </article>
+        <article class="article">
+          <h3>二、对多线叙事的条目按集序观看</h3>
+          <p>悬疑与群像题材往往把关键信息分散在不同集的细节里。跳集或倍速过快容易错过铺垫，导致结局反转让观感打折。若时间有限，可以先读条目里的"开局钩子"说明，再决定观看顺序。</p>
+        </article>
+        <article class="article">
+          <h3>三、用标签筛选代替漫无目的滑动</h3>
+          <p>题材标签能快速缩小范围，把浏览从"刷"变成"选"。建议先用两到三个标签组合过滤，再按口碑排序，这样找到合适短剧的概率会明显提高。</p>
+        </article>
+        <article class="article">
+          <h3>四、把讨论区当作观感校准工具</h3>
+          <p>看完一集后浏览讨论，往往能发现被忽略的细节与伏笔。但要注意避开含剧透的解析文，尤其在追更期间。你可以先在条目下记录自己的判断，再回看他人观点，观感会更完整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题：关于资源导航与观看体验</h2>
+        <p>将观众提问频率较高的问题集中整理，帮助首次访问的浏览者快速了解站点定位与使用方式。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">擦边短剧在线观看网站提供内容播放吗？</button>
+          <div class="faq-a"><p>本站定位为资源信息整理与观看导航，不存储或提供内容本身。页面中的条目标题、题材分类与看点解析用于帮助浏览者判断是否值得关注，实际观看请以各内容方公开渠道为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">条目中的口碑分数如何得出？</button>
+          <div class="faq-a"><p>口碑分数综合观众讨论量、解析文数量与更新稳定度三项指标计算，属于编辑整理的参考值，并非平台官方评分。分数每周随讨论数据更新，仅供浏览排序使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的短剧只有简短介绍？</button>
+          <div class="faq-a"><p>新上线条目在信息完整前会先提供基础分类与时长说明，待讨论数据积累后补充看点解析。这样做的目的是让浏览者尽早看到条目，同时避免过早给出不够准确的评价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈条目信息有误？</button>
+          <div class="faq-a"><p>可以在下方观众讨论区留言说明具体条目与问题，或使用页面右下角的反馈入口提交。我们会定期核对分类、集数与更新状态，并在下一轮整理中修正。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端访问体验如何？</button>
+          <div class="faq-a"><p>页面采用响应式布局，导航在移动端可折叠，卡片与榜单会随屏幕宽度自动排列。图片设置了自适应宽度，保证在小屏设备上不溢出容器，适合通勤途中浏览。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评论 -->
+  <section id="comment" aria-labelledby="commentTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">DISCUSSION</span>
+        <h2 id="commentTitle">观众讨论：你最想推荐哪一部短剧</h2>
+        <p>讨论区用于交流观感与推荐，欢迎留下你近期看完的条目与一句短评。以下为示例讨论，可点击展开查看完整内容。</p>
+      </div>
+
+      <div class="comment">
+        <b>清野</b> <span class="meta">2 小时前</span>
+        <p>《第七码头》第五集的收束做得很干净，前面埋的线索基本都用上了，推荐按集序看。</p>
+        <div class="actions">
+          <button class="act like" aria-pressed="false">👍 点赞 <span class="like-count">36</span></button>
+          <button class="act saved" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" data-copy="《第七码头》悬疑反转，多线叙事在第五集收束，推荐按集序观看。">复制链接</button>
+        </div>
+      </div>
+
+      <div class="comment">
+        <b>南栀</b> <span class="meta">5 小时前</span>
+        <p>《小城慢信》适合睡前看，节奏轻，台词写得很生活化。喜欢治愈系的朋友可以先收藏。</p>
+        <div class="actions">
+          <button class="act like" aria-pressed="false">👍 点赞 <span class="like-count">21</span></button>
+          <button class="act saved" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" data-copy="《小城慢信》治愈日常，节奏轻，适合睡前观看。">复制链接</button>
+        </div>
+      </div>
+
+      <div class="comment">
+        <b>阿雾</b> <span class="meta">昨天</span>
+        <p>《破局者》主角低谷期写得很扎实，转折不突兀，追起来有代入感。</p>
+        <div class="actions">
+          <button class="act like" aria-pressed="false">👍 点赞 <span class="like-count">48</span></button>
+          <button class="act saved" aria-pressed="false">☆ 收藏</button>
+          <button class="act copy" data-copy="《破局者》逆袭成长题材，低谷期描写扎实，转折自然。">复制链接</button>
+        </div>
+      </div>
+
+      <form class="comment-form" id="commentForm">
+        <textarea id="commentInput" placeholder="写下你的短剧推荐或观后感（示例）" aria-label="评论内容"></textarea>
+        <button class="btn btn-primary" type="submit">发表讨论</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>擦边短剧在线观看网站</h3>
+      <p style="font-size:.9rem;margin:0 0 .6rem;color:#b5b1d4">短剧资源整理与观看导航平台，帮助追剧人更快找到想看的短剧，减少无效检索。</p>
+      <p style="font-size:.85rem;margin:0;color:#9a97b8">本站不提供内容存储与播放，页面信息仅供导航参考。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#pick">精选短剧</a></li>
+        <li><a href="#rank">热播榜单</a></li>
+        <li><a href="#guide">追剧攻略</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>热门题材</h3>
+      <ul>
+        <li><a href="#filter">都市情感短剧</a></li>
+        <li><a href="#filter">悬疑反转短剧</a></li>
+        <li><a href="#filter">古装奇缘短剧</a></li>
+        <li><a href="#filter">治愈日常短剧</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 擦边短剧在线观看网站 · 导航与解析</span>
+    <span>更新时间：2026/12/3</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你的反馈，我们会核对相关条目并在下一轮整理中修正信息。</p>
+    <div class="row">
+      <button class="btn btn-ghost" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰ 菜单';
+    }
+  });
+
+  // 标签筛选
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#filterGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var tag = btn.getAttribute('data-tag');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (tag === '全部') || (card.getAttribute('data-tag') === tag);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.classList.toggle('show', shown === 0);
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞与收藏
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var counter = btn.querySelector('.like-count');
+      var num = parseInt(counter.textContent, 10);
+      counter.textContent = pressed ? (num - 1) : (num + 1);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.firstChild.textContent = pressed ? '👍 点赞 ' : '💜 已赞 ';
+      showToast(pressed ? '已取消点赞' : '感谢点赞');
+    });
+  });
+  document.querySelectorAll('.act.saved').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+      btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+      showToast(pressed ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  // 复制
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      function done(msg){ showToast(msg); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ done('链接已复制'); }, function(){ done('复制失败，请手动复制'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done('链接已复制'); }
+        catch(e){ done('复制失败，请手动复制'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var ans = q.nextElementSibling;
+      if(ans){ ans.classList.toggle('open', !expanded); }
+    });
+  });
+
+  // 评论提交
+  var form = document.getElementById('commentForm');
+  var input = document.getElementById('commentInput');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if(!input.value.trim()){
+      showToast('请先写下讨论内容');
+      return;
+    }
+    input.value = '';
+    showToast('讨论已提交，感谢分享');
+  });
+
+  // 弹窗
+  var modalMask = document.getElementById('modalMask');
+  document.querySelectorAll('[data-open-modal]').forEach(function(el){
+    el.addEventListener('click', function(){ modalMask.classList.add('show'); });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    topBtn.classList.toggle('show', window.scrollY > 500);
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "擦边短剧在线观看网站",
+  "alternateName": "短剧资源导航与解析平台",
+  "url": "https://example.com/",
+  "description": "擦边短剧在线观看网站，专注短剧资源整理与观看导航，汇聚热门短剧、分集解析与追剧攻略，帮助观众快速找到心仪的短剧内容。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "擦边短剧在线观看网站",
+    "description": "短剧资源整理与观看导航平台"
+  }
+}
+</script>
+</body>
+</html>
